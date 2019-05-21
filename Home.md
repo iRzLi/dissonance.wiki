@@ -3,5 +3,5 @@ Welcome to the dissonance wiki!
 # Dissonance Design Documents
 
 [Dissonance Live](#)
-* [MVP list](#)
+* [MVP list](https://github.com/iRzLi/dissonance/wiki/MVP-list)
 * [Schema](#)
