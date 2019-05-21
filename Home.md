@@ -4,4 +4,4 @@ Welcome to the dissonance wiki!
 
 [Dissonance Live](#)
 * [MVP list](https://github.com/iRzLi/dissonance/wiki/MVP-list)
-* [Schema](#)
+* [Schema](https://github.com/iRzLi/dissonance/wiki/Schema)
