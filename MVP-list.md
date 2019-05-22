@@ -4,6 +4,7 @@ dissonance, a discord clone, is an instant messaging platform based around serve
 ### 1. Hosting on Heroku
 ### 2. New account creation, login
 * Users can sign up, sign in, log out
+* There is a demo login
 * Users can't use any features without first logging in
 ### 3. Servers
 * Users can create servers
