@@ -5,3 +5,4 @@ Welcome to the dissonance wiki!
 [Dissonance Live](#)
 * [MVP list](https://github.com/iRzLi/dissonance/wiki/MVP-list)
 * [Schema](https://github.com/iRzLi/dissonance/wiki/Schema)
+* [Sample State](https://github.com/iRzLi/dissonance/wiki/Sample-State)
