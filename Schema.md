@@ -37,6 +37,7 @@
 * `server_id` references `servers`
 * index on `:user_id`, unique: true
 * index on `:server_id`, unique: true
+* `:user_role`, inclusion: { in: ["admin", "member"] }
 
 ## `channels`
 | column name | data type | details |
