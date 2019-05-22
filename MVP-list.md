@@ -15,7 +15,7 @@ dissonance, a discord clone, is an instant messaging platform based around serve
 * Members can post into the channels of a server
 ### 5. Live Chat
 * The channels are live chats
-* The live chat is implemented with socket.io
+* The live chat is implemented with websockets
 ### 6. Direct Messaging via private servers
 * Users should also be able to search for other users along with servers
 * Users should be able to direct message one another
