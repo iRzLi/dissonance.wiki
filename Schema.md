@@ -1,5 +1,5 @@
 # Schema
-## users
+## `users`
 | column name | data type | details |
 | --- | --- |  --- |
 | id | integer | not null, primary key |
@@ -13,4 +13,64 @@
 * index on `[:username, :username_number]`, unique: true
 * index on `:email`, unique: true
 * index on `:session_token`, unique: true
+
+## `servers`
+| column name | data type | details |
+| --- | --- |  --- |
+| id | integer | not null, primary key |
+| name | string | not null |
+| join_link | string | not null, indexed, unique |
+| admin_id | integer | not null, indexed, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* `admin_id` references `users`
+* index on `:admin_id`
+* index on `:join_link `, unique: true
+
+## `servers_users`
+| column name | data type | details |
+| --- | --- |  --- |
+| id | integer | not null, primary key |
+| user_id | integer | not null, indexed, foreign key |
+| server_id | integer | not null, indexed, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* `user_id` references `users`
+* `server_id` references `servers`
+* index on `:user_id`, unique: true
+* index on `:server_id`, unique: true
+
+## `channels`
+| column name | data type | details |
+| --- | --- |  --- |
+| id | integer | not null, primary key |
+| name | string | not null |
+| server_id | integer | not null, indexed, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* `server_id` references `servers`
+* index on `:server_id`
+* index on `[:server_id, :name]`, unique: true
+
+## `channels_posts`
+| column name | data type | details |
+| --- | --- |  --- |
+| id | integer | not null, primary key |
+| channel_id | integer | not null, indexed, foreign key |
+| post_id | integer | not null, indexed, foreign key |
+* `channel_id` references `channels`
+* `post_id` references `posts`
+* index on `:channel_id`
+* index on `:post_id`
+
+## `posts`
+| column name | data type | details |
+| --- | --- |  --- |
+| id | integer | not null, primary key |
+| user_id | integer | not null, primary key |
+| channel_id | integer | not null, primary key |
+* `user_id` references `users`
+* `channel_id` references `channels`
+* index on `:user_id`
+* index on `:channel_id`
 
