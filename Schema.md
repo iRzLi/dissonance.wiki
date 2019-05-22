@@ -29,7 +29,7 @@
 | --- | --- |  --- |
 | id | integer | not null, primary key |
 | user_id | integer | not null, indexed, foreign key |
-| user_admin_role | boolean | not null |
+| user_role | string | not null |
 | server_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
