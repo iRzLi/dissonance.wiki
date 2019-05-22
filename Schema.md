@@ -20,11 +20,8 @@
 | id | integer | not null, primary key |
 | name | string | not null |
 | join_link | string | not null, indexed, unique |
-| admin_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-* `admin_id` references `users`
-* index on `:admin_id`
 * index on `:join_link `, unique: true
 
 ## `servers_users`
@@ -32,6 +29,7 @@
 | --- | --- |  --- |
 | id | integer | not null, primary key |
 | user_id | integer | not null, indexed, foreign key |
+| user_admin_role | boolean | not null |
 | server_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
