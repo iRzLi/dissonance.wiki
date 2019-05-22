@@ -7,8 +7,7 @@ dissonance, a discord clone, is an instant messaging platform based around serve
 * Users can't use any features without first logging in
 ### 3. Servers
 * Users can create servers
-* Users can search for a server by name
-* Users can join servers
+* Users can join servers through a link
 ### 4. Channels within servers
 * The admin can create channels within the server
 * Members of a server can post into the channels of a server
