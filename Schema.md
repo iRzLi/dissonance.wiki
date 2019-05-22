@@ -20,9 +20,11 @@
 | id | integer | not null, primary key |
 | name | string | not null |
 | join_link | string | not null, indexed, unique |
+| server_type | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * index on `:join_link `, unique: true
+* `:server_type`, inclusion: { in: ["private", "public"] }
 
 ## `servers_users`
 | column name | data type | details |
