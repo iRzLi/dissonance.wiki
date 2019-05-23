@@ -50,11 +50,13 @@
                     id: 1,
                     username: "testuser",
                     username_number: 2334,
+                    server_ids: [1,2,3],
                 }
                 2: {
-                    id: 1,
+                    id: 2,
                     username: "John",
                     username_number: 435,
+                    server_ids: [1,2,3],
                 }
             },
         },
