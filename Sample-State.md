@@ -30,16 +30,19 @@
                     id: 22,
                     user_id: 1,
                     post: "Hey there",
+                    channel_id: 23,
                 }
                 23: {
                     id: 23,
                     user_id: 1,
                     post: "Try this",
+                    channel_id: 23,
                 }
-                23: {
+                24: {
                     id: 24,
                     user_id: 1,
                     post: "Hey anyone there?",
+                    channel_id: 26,
                 }
             },
             users: {
