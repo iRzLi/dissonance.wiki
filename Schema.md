@@ -53,18 +53,6 @@
 * index on `:server_id`
 * index on `[:server_id, :name]`, unique: true
 
-## `channels_posts`
-| column name | data type | details |
-| --- | --- |  --- |
-| id | integer | not null, primary key |
-| channel_id | integer | not null, indexed, foreign key |
-| post_id | integer | not null, indexed, foreign key |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
-* `channel_id` references `channels`
-* `post_id` references `posts`
-* index on `:channel_id`
-* index on `:post_id`
 
 ## `posts`
 | column name | data type | details |
@@ -72,6 +60,7 @@
 | id | integer | not null, primary key |
 | user_id | integer | not null, primary key |
 | channel_id | integer | not null, primary key |
+| post_bod | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * `user_id` references `users`
