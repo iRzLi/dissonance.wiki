@@ -6,3 +6,5 @@ Welcome to the dissonance wiki!
 * [MVP list](https://github.com/iRzLi/dissonance/wiki/MVP-list)
 * [Schema](https://github.com/iRzLi/dissonance/wiki/Schema)
 * [Sample State](https://github.com/iRzLi/dissonance/wiki/Sample-State)
+* [Frontend Routes](https://github.com/iRzLi/dissonance/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/iRzLi/dissonance/wiki/Backend-Routes)
