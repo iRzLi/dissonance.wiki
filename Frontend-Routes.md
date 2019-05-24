@@ -6,10 +6,11 @@ The components are organized as follows:
 
 main component: 
 * `/`
-  * `splash - changes if logged in or not`
+  * `splash`
 * `/login`
   * `SessionForm`
 * `/signup`
   * `SessionForm`
 * `/channels/:channelId`
   * `channel showed along with all comments inside that channel`
+  * `only for logged in users`
