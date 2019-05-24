@@ -31,18 +31,24 @@
                     user_id: 1,
                     post: "Hey there",
                     channel_id: 23,
+                    created_at: Thu May 23 2019 22:42:21 GMT-0400 (Eastern Daylight Time),
+                    updated_at: Thu May 23 2019 22:42:21 GMT-0400 (Eastern Daylight Time),
                 }
                 23: {
                     id: 23,
                     user_id: 1,
                     post: "Try this",
-                    channel_id: 23,
+                    channel_id: 26,
+                    created_at: Thu May 23 2019 22:42:21 GMT-0400 (Eastern Daylight Time),
+                    updated_at: Thu May 23 2019 22:42:21 GMT-0400 (Eastern Daylight Time),
                 }
                 24: {
                     id: 24,
                     user_id: 1,
                     post: "Hey anyone there?",
                     channel_id: 26,
+                    created_at: Thu May 23 2019 22:42:23 GMT-0400 (Eastern Daylight Time),
+                    updated_at: Fri May 24 2019 22:42:21 GMT-0400 (Eastern Daylight Time),
                 }
             },
             users: {
