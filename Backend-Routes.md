@@ -15,6 +15,7 @@
 ### channels
 * `GET /api/channels` - returns the channel along with post ids
 * `POST /api/channels` - creates a new channel
+* `PATCH /api/channels` - edits a channel's name
 * `DELETE /api/channels/:id` - deletes a channel
 ### posts
 * `GET /api/posts` - returns the post along with channel id and user id along with post created and updated times
