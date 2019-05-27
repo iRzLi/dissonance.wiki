@@ -2,21 +2,21 @@
 dissonance, a discord clone, is an instant messaging platform based around servers/groups
 
 ### 1. Hosting on Heroku
-### 2. New account creation, login
+### 2. New account creation, login (1 day)
 * Users can sign up, sign in, log out
 * There is a demo login
 * Users can't use any features without first logging in
-### 3. Live Chat
+### 3. Live Chat (? days)
 * There are chatrooms use instant messages
 * The live chat is implemented with action cable
-### 4. Servers
+### 4. Servers (1 day)
 * Users can create servers
 * Users can join servers through a link
-### 5. Channels within servers
+### 5. Channels within servers (2 day)
 * The admin can create channels within the server
 * Members of a server can post into the channels of a server
 * Members can post into the channels of a server
-### 6. Direct Messaging via private servers
+### 6. Direct Messaging via private servers (2 day)
 * Users should also be able to search for other users along with servers
 * Users should be able to direct message one another
 ### 7. Production README
