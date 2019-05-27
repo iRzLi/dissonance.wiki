@@ -12,11 +12,11 @@ dissonance, a discord clone, is an instant messaging platform based around serve
 ### 4. Servers (1 day)
 * Users can create servers
 * Users can join servers through a link
-### 5. Channels within servers (2 day)
+### 5. Channels within servers (2 days)
 * The admin can create channels within the server
 * Members of a server can post into the channels of a server
 * Members can post into the channels of a server
-### 6. Direct Messaging via private servers (2 day)
+### 6. Direct Messaging via private servers (2 days)
 * Users should also be able to search for other users along with servers
 * Users should be able to direct message one another
 ### 7. Production README
