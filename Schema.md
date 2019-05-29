@@ -20,7 +20,7 @@
 | id | integer | not null, primary key |
 | name | string | not null |
 | join_link | string | not null, indexed, unique |
-| server_type | string | not null |
+| public | boolean | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * index on `:join_link `, unique: true
@@ -31,7 +31,7 @@
 | --- | --- |  --- |
 | id | integer | not null, primary key |
 | user_id | integer | not null, indexed, foreign key |
-| user_role | string | not null |
+| admin | boolean | not null |
 | server_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -54,13 +54,13 @@
 * index on `[:server_id, :name]`, unique: true
 
 
-## `posts`
+## `messages`
 | column name | data type | details |
 | --- | --- |  --- |
 | id | integer | not null, primary key |
 | user_id | integer | not null, primary key |
 | channel_id | integer | not null, primary key |
-| post_bod | string | not null |
+| body | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * `user_id` references `users`
