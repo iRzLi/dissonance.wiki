@@ -6,6 +6,7 @@
                     name: "coding",
                     channel_ids: [23,27,34], 
                     user_ids: [11,22,23,34],
+                    admin_id: 1,
 
                 },
                 4: {
@@ -13,23 +14,26 @@
                     name: "cooking",
                     channel_ids: [26],
                     user_ids: [1,2,22,33],
+                    admin_id: 2,
                 },
             },
             channels: {
                 23: {
                     id: 23,
+                    name: "general",
                     post_ids: [22,23,34,135,232],
                 },
                 26: {
                     id: 26,
+                    name: "candy",
                     post_ids: [24,45,46,51,54],
                 },
             },
-            posts: {
+            messages: {
                 22: {
                     id: 22,
                     user_id: 1,
-                    post: "Hey there",
+                    body: "Hey there",
                     channel_id: 23,
                     created_at: Thu May 23 2019 22:42:21 GMT-0400 (Eastern Daylight Time),
                     updated_at: Thu May 23 2019 22:42:21 GMT-0400 (Eastern Daylight Time),
