@@ -4,29 +4,33 @@
                 3: {
                     id: 3,
                     name: "coding",
-                    channel_ids: [23,27,34], 
+                    room_ids: [23,27,34], 
                     user_ids: [11,22,23,34],
                     admin_id: 1,
+                    join_link: "dsfjhkKDShsdff",
+                    public: false,
 
                 },
                 4: {
                     id: 4,
                     name: "cooking",
-                    channel_ids: [26],
+                    room_ids: [26],
                     user_ids: [1,2,22,33],
                     admin_id: 2,
+                    join_link: "Kzny6KDShsdfas",
+                    public: false,
                 },
             },
-            channels: {
+            rooms: {
                 23: {
                     id: 23,
                     name: "general",
-                    post_ids: [22,23,34,135,232],
+                    message_ids: [22,23,34,135,232],
                 },
                 26: {
                     id: 26,
                     name: "candy",
-                    post_ids: [24,45,46,51,54],
+                    message_ids: [24,45,46,51,54],
                 },
             },
             messages: {
@@ -34,7 +38,7 @@
                     id: 22,
                     user_id: 1,
                     body: "Hey there",
-                    channel_id: 23,
+                    room_id: 23,
                     created_at: Thu May 23 2019 22:42:21 GMT-0400 (Eastern Daylight Time),
                     updated_at: Thu May 23 2019 22:42:21 GMT-0400 (Eastern Daylight Time),
                 }
@@ -42,7 +46,7 @@
                     id: 23,
                     user_id: 1,
                     post: "Try this",
-                    channel_id: 26,
+                    room_id: 26,
                     created_at: Thu May 23 2019 22:42:21 GMT-0400 (Eastern Daylight Time),
                     updated_at: Thu May 23 2019 22:42:21 GMT-0400 (Eastern Daylight Time),
                 }
@@ -50,7 +54,7 @@
                     id: 24,
                     user_id: 1,
                     post: "Hey anyone there?",
-                    channel_id: 26,
+                    room_id: 26,
                     created_at: Thu May 23 2019 22:42:23 GMT-0400 (Eastern Daylight Time),
                     updated_at: Fri May 24 2019 22:42:21 GMT-0400 (Eastern Daylight Time),
                 }
@@ -69,5 +73,15 @@
                     server_ids: [1,2,3],
                 }
             },
+        },
+        errors: {
+                session: [],
+                server: ["Invalid link"],
+        },
+        session: {
+                id: 4,
+        },
+        ui: {
+            modal: null,
         },
     }
