@@ -41,7 +41,7 @@
 * index on `:server_id`, unique: true
 * `:user_role`, inclusion: { in: ["admin", "member"] }
 
-## `channels`
+## `rooms`
 | column name | data type | details |
 | --- | --- |  --- |
 | id | integer | not null, primary key |
@@ -59,12 +59,12 @@
 | --- | --- |  --- |
 | id | integer | not null, primary key |
 | user_id | integer | not null, primary key |
-| channel_id | integer | not null, primary key |
+| room_d | integer | not null, primary key |
 | body | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * `user_id` references `users`
-* `channel_id` references `channels`
+* `room_id` references `rooms`
 * index on `:user_id`
-* index on `:channel_id`
+* index on `:room_id`
 
