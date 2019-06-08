@@ -1,4 +1,4 @@
-# MVP list
+# MVP List
 dissonance, a discord clone, is an instant messaging platform based around servers/groups
 
 ### 1. Hosting on Heroku
