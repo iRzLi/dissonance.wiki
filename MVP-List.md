@@ -28,6 +28,7 @@ dissonance, a discord clone, is an instant messaging platform based around serve
 * Users can search for one another
 * Users can send friends requests
 * Users can accept/deny/delete friends
+* Users can DM their friends
 ### 9. Edits and deletes and AWS link up
 * Users can edit their profile
 * Users can leave a server
