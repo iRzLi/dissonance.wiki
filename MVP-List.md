@@ -6,7 +6,7 @@ dissonance, a discord clone, is an instant messaging platform based around serve
 * Users can sign up, sign in, log out
 * There is a demo login
 * Users can't use any features without first logging in
-### 3. Live Chat (? days)
+### 3. Live Chat (3 days)
 * There are chatrooms use instant messages
 * The live chat is implemented with action cable
 ### 4. Servers (1 day)
@@ -18,7 +18,7 @@ dissonance, a discord clone, is an instant messaging platform based around serve
 * Members of a server can change the room they are currently in
 ### 6. Direct Messaging via private rooms (2 days)
 * Users should be able to direct message one another
-* Users should also be able to direct message other users with servers that they are in
+* Users are only able to direct message other users with servers that they are in
 
 ### 7. Production README
 
