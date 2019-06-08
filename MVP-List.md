@@ -17,6 +17,7 @@ dissonance, a discord clone, is an instant messaging platform based around serve
 * Members of a server can post into the rooms of a server
 * Members of a server can change the room they are currently in
 ### 6. Direct Messaging via private rooms (2 days)
+* Rooms show all users within that server so users can create private rooms through that list
 * Users should be able to direct message one another
 * Users are only able to direct message other users with servers that they are in
 ### 7. Production README
