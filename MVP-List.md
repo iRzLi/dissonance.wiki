@@ -20,6 +20,7 @@ dissonance, a discord clone, is an instant messaging platform based around serve
 * Users should be able to direct message one another
 * Users are only able to direct message other users with servers that they are in
 
+
 ### 7. Production README
 
 ## Bonuses
@@ -28,9 +29,10 @@ dissonance, a discord clone, is an instant messaging platform based around serve
 * Users can edit their profile
 * Users can leave a server
 * Rooms can be deleted by the admin
-### 9. Rooms are reactive
-* When someone is typing it has a clear symbol (Guest is typing...)
-* Rooms show who is offline/online
+### 9. Allow for friendships
+* Users can search for one another
+* Users can send friends requests
+* Users can accept/deny/delete friends
 ### 10. Search for messages
 * There is a search bar on each room
 * Users can search through a room for a specific message
