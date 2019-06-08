@@ -12,25 +12,26 @@ dissonance, a discord clone, is an instant messaging platform based around serve
 ### 4. Servers (1 day)
 * Users can create servers
 * Users can join servers through a link
-### 5. Channels within servers (2 days)
-* The admin can create channels within the server
-* Members of a server can post into the channels of a server
-* Members of a server can change the channel they are in
-### 6. Direct Messaging via private servers (2 days)
-* Users should also be able to search for other users along with servers
+### 5. Rooms within servers (2 days)
+* The admin can create rooms within the server
+* Members of a server can post into the rooms of a server
+* Members of a server can change the room they are currently in
+### 6. Direct Messaging via private rooms (2 days)
 * Users should be able to direct message one another
+* Users should also be able to direct message other users with servers that they are in
+
 ### 7. Production README
 
 ## Bonuses
 
 ### 8. Notifications
-* When someone tags you inside a channel it shows
-* When a channel you currently aren't on has new messages it shows white
-* When there isn't a new message the channel looks grayed out
-### 9. Channels are reactive
+* When someone tags you inside a room it shows
+* When a room you currently aren't on has new messages it shows white
+* When there isn't a new message the room looks grayed out
+### 9. Rooms are reactive
 * When someone is typing it has a clear symbol (Guest is typing...)
-* Channels show who is offline/online
+* Rooms show who is offline/online
 ### 10. Search for messages
-* There is a search bar on each channel
-* Users can search through a channel for a specific message
+* There is a search bar on each room
+* Users can search through a room for a specific message
 
